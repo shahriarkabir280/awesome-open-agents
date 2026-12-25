@@ -1,18 +1,18 @@
 # Awesome Open Agents
 
-A curated list of open-source AI agents that do real work for people and businesses, grouped by whom they act for:
+A curated list of open-source AI agents that do real work for people and businesses.
 
-- **Personal agents** act for one person. They run all the time, keep that person's memory, use tools such as email, calendar, messages and the browser, and can take messages from others.
-- **Service agents** offer one service that other people, agents or businesses use: research, writing, translation, documents, data, marketing, sales and more.
-- **Organization agents** are a business's own front desk or back office: support desks, receptionists, shop and hotel assistants, and internal helpdesks.
+The list is grouped by whom an agent works for:
 
-Each entry was checked on its repository in December 2026: the license, recent activity, which models it works with, and how to talk to it. Licenses and projects change, so check the repository before you use one.
+- **Personal agents** work for one person. Most run in the background, remember context, and use tools such as email, calendar, chat apps and the browser.
+- **Service agents** do one kind of job, such as research, writing, translation, documents, data, marketing or sales.
+- **Organization agents** work for a business: support desks, receptionists, shop and hotel assistants, and internal helpdesks.
 
-**Not listed:** coding agents, agent frameworks and SDKs, tutorials, toy demos, and plain tool servers that do no reasoning of their own.
+Licenses and activity were last reviewed in December 2026. Projects change, so check each repository before use.
 
-**License key:** ✅ permissive (MIT, Apache-2.0, BSD, MPL). ⚠️ copyleft (AGPL, GPL): fine to run unchanged; if you change it and offer it over a network, you must publish your changes. ❌ restrictive (non-commercial, source-available, or extra terms).
+**License key:** ✅ permissive (MIT, Apache-2.0, BSD, MPL). ⚠️ copyleft (AGPL, GPL): free to run; changes offered over a network must be published. Extra terms, where a project has them, are noted in its row.
 
-**Interface:** A2A is the Agent2Agent protocol. MCP is the Model Context Protocol. "Library" means there is no server of its own, so you add a thin API around it.
+**Interface:** how other software talks to the agent. A2A is the Agent2Agent protocol. MCP is the Model Context Protocol. "Library" means it is used from code and has no server of its own.
 
 ## Contents
 
@@ -51,11 +51,9 @@ Each entry was checked on its repository in December 2026: the license, recent a
   - [Property management](#property-management)
   - [Hotels](#hotels)
   - [Inside a company](#inside-a-company)
-- [Cloud-bound samples](#cloud-bound-samples)
+- [Vendor samples](#vendor-samples)
 - [Platforms for building agents](#platforms-for-building-agents)
-- [Agents that already speak A2A](#agents-that-already-speak-a2a)
-- [Still missing](#still-missing)
-- [Not listed, and why](#not-listed-and-why)
+- [Agents with A2A support](#agents-with-a2a-support)
 - [Contributing](#contributing)
 
 ## Personal agents
@@ -99,7 +97,7 @@ Each entry was checked on its repository in December 2026: the license, recent a
 
 ### Personal AI apps
 
-These answer when opened but don't run on their own. Several work well behind a service API.
+Apps with an AI assistant built in. They work when opened rather than running in the background.
 
 | App | What it does | License |
 |---|---|---|
@@ -377,9 +375,9 @@ Note: LobbyStack moved from AGPL-3.0 to MIT on 2026-09-16. Versions before that 
 | [nao](https://github.com/getnao/nao) | Agentic BI | ✅ Apache-2.0 with enterprise parts | UI, Slack, MCP | |
 | [Frappe Assistant Core](https://github.com/buildswithpaul/Frappe_Assistant_Core) | Assistant for ERPNext businesses | ⚠️ AGPL-3.0 | MCP | |
 
-## Cloud-bound samples
+## Vendor samples
 
-Complete agents from cloud vendors that need that vendor's services or run on sample data. Good starting points, not ready to run elsewhere.
+Complete agents published by cloud providers. They depend on that provider's services and often run on sample data.
 
 | Sample | What it does | Ties |
 |---|---|---|
@@ -404,41 +402,20 @@ Not agents themselves; you build agents on them.
 | [massing](https://github.com/ibuilder/massing) | BIM and general-contractor portal | ✅ MIT |
 | [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff) | Construction takeoff and estimating (AI from a paid marketplace) | ⚠️ AGPL-3.0 |
 
-## Agents that already speak A2A
+## Agents with A2A support
 
-Ready to talk to other agents over the Agent2Agent protocol without an adapter: OpenClaw, Hermes Agent (plugin), ZeroClaw, NullClaw, OpenCrabs, RsClaw, QwenPaw (plugin), zeph, Bitterbot, echo-agent, MultiAgentPPT and AVA (outbound). So far A2A shows up mostly in personal agents. We found no mature service or organization agent that ships with it.
-
-## Still missing
-
-No good open-source agent was found for these yet. Contributions are welcome.
-
-- Restaurant reservations (ordering exists; see Restaurants)
-- Clinic intake forms and prescription refills
-- Shipment tracking and delivery scheduling
-- Sales proposals, quotes and call analysis
-- Email campaigns
-- Real-estate listing writing and viewing booking
-- Hotel concierge
-- Insurance and banking agents that aren't tied to one cloud
-- Farm advice, field-service dispatch, energy and utilities support
-- Government benefits, immigration help, legal aid and nonprofit grant writing
-- Accessibility (plain-language rewriting) and mobile-money assistants
-
-## Not listed, and why
-
-- **Non-commercial or source-available licenses:** GAIA, FamilyWell, Hexabot, Attendee, LogisticsX, microrealestate, SparkyFitness, Notifuse, Bytedesk.
-- **Extra license terms:** Sparrow, Evo CRM, SQLBot, Ignitic, tgo.
-- **Paid license needed:** Chatwoot's AI agent needs its enterprise license.
-- **Archived or no longer maintained:** SalesGPT, Vanna, open_deep_research, STORM, Dataherald, Second-Me, OpenHealth, Mail-0/Zero, Dialoqbase, WebWhiz, JoyAgent-JDGenie, Loki.
-- **Unofficial messaging clients:** KakaoTalk and WeChat login bridges.
-- **Mental-health companions** without clinical review.
-- **Terms-of-service risk:** tools that run on consumer chat subscriptions instead of API keys, and auto-posting or auto-apply bots.
-- **No license file:** BettaFish, WriteHERE, dexter.
-- **Frameworks or platforms rather than agents:** Botpress, Parlant, Agent Zero, smolagents, AgentScope, Qwen-Agent, MaxKB.
+These agents support the Agent2Agent protocol out of the box: OpenClaw, Hermes Agent (plugin), ZeroClaw, NullClaw, OpenCrabs, RsClaw, QwenPaw (plugin), zeph, Bitterbot, echo-agent, MultiAgentPPT and AVA (outbound calls only).
 
 ## Contributing
 
-Pull requests are welcome. For a new entry, check the project's LICENSE file and recent activity, and say what it does in one line. Keep to agents that do real work for a person, as a service, or for a business.
+Pull requests are welcome. A good entry:
+
+- is open source, with a LICENSE file in the repository
+- is maintained, with recent commits or releases
+- does real work for a person, as a service, or for a business
+- is an agent or an app, not a framework, SDK, tutorial or coding agent
+
+Describe what it does in one line and add its license and interface.
 
 ## License
 
