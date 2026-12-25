@@ -36,6 +36,9 @@ Each entry was checked on its repository in December 2026: the license, recent a
   - [Education](#education)
   - [Travel](#travel)
   - [Shipping](#shipping)
+  - [Procurement and bids](#procurement-and-bids)
+  - [Construction](#construction)
+  - [Health information](#health-information)
   - [Real estate](#real-estate)
   - [Browser tasks](#browser-tasks)
   - [News and fact-checking](#news-and-fact-checking)
@@ -45,6 +48,7 @@ Each entry was checked on its repository in December 2026: the license, recent a
   - [Shops and commerce](#shops-and-commerce)
   - [Restaurants](#restaurants)
   - [Clinics](#clinics)
+  - [Property management](#property-management)
   - [Hotels](#hotels)
   - [Inside a company](#inside-a-company)
 - [Cloud-bound samples](#cloud-bound-samples)
@@ -80,6 +84,10 @@ Each entry was checked on its repository in December 2026: the license, recent a
 | [Nextcloud Context Agent](https://github.com/nextcloud/context_agent) | Acts inside Nextcloud: email, Talk messages, calendar | ⚠️ AGPL-3.0 | Nextcloud | For Nextcloud users |
 | [echo-agent](https://github.com/fuyuxiang/echo-agent) | Always-on personal agent | ⚠️ AGPL-3.0 | A2A | Docs in Chinese |
 | [actual-ai](https://github.com/sakowicz/actual-ai) | Categorises transactions in Actual Budget | ✅ MIT | Scheduled job | Narrow |
+| [CowAgent](https://github.com/zhayujie/CowAgent) | Personal agent in 12 channels, including WeChat through Tencent's official API (formerly chatgpt-on-wechat) | ✅ MIT | OpenAI-compatible API (runs the full agent), MCP | Mature; keep the consumer-subscription option off |
+| [HybridClaw](https://github.com/HybridAIOne/hybridclaw) | Personal or team agent with office, CRM and finance skills; sandbox, approvals, audit trail | ✅ MIT | OpenAI-compatible API, MCP, chat apps, email | From Germany; optional hosted memory |
+| [home-generative-agent](https://github.com/goruck/home-generative-agent) | Agent inside Home Assistant: controls devices, remembers, watches for anomalies, writes automations | ✅ MIT | Home Assistant | Runs on local models; useful for elder care; face recognition is optional |
+| [Clawbolt](https://github.com/mozilla-ai/clawbolt) | Assistant for tradespeople over SMS, iMessage and Telegram: rates, job notes, estimates, invoices | ✅ Apache-2.0 | Chat apps | Archived in 2026; pin the last release |
 
 ### Agents for one task
 
@@ -107,6 +115,8 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [Sure](https://github.com/we-promise/sure) | Budget and net-worth app with an AI assistant | ⚠️ AGPL-3.0 |
 | [FreeLingo](https://github.com/artcc/freelingo) | Language tutor with voice practice | ⚠️ AGPL-3.0 |
 | [Family-OS](https://github.com/onurceri/family-os) | Family organizer: AI suggests, people approve | ⚠️ AGPL-3.0 |
+| [open-mechanic](https://github.com/speed785/open-mechanic) | Car OBD-II readings to plain-English diagnosis (needs an adapter) | ✅ MIT |
+| [CarWatch](https://github.com/ThinkOffApp/CarWatch) | The car as an offline chat agent on a Raspberry Pi | ⚠️ AGPL-3.0 |
 
 ## Service agents
 
@@ -123,6 +133,8 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [Kotaemon](https://github.com/Cinnamon/kotaemon) | Questions over documents | ✅ Apache-2.0 | Web UI | Slowing |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Market and strategy research | ✅ MIT | API, MCP | Use for research only, never automatic trading |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Team of analyst agents studies a stock | ✅ Apache-2.0 | CLI | Not financial advice |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Stock in, daily analysis report out | ✅ MIT | FastAPI, chat apps | Not financial advice |
+| [dexter-jp](https://github.com/edinetdb/dexter-jp) | Research on Japanese listed companies | ✅ MIT | CLI | Needs an EDINET DB key |
 | [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Equity research reports | ✅ Apache-2.0 | | Platform-like |
 | [Financial Advisor](https://github.com/google/adk-recipes/tree/main/contrib/python/financial-advisor) | Market analysis, strategy and risk notes for a ticker | ✅ Apache-2.0 | ADK HTTP API | Google sample; Gemini; not financial advice |
 
@@ -141,6 +153,7 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [summarize](https://github.com/steipete/summarize) | URL, YouTube, podcast or file to summary | ✅ MIT | CLI with JSON output | |
 | [content-core](https://github.com/lfnovo/content-core) | Read and summarise any URL or file | ✅ MIT | Library, CLI, MCP | |
 | [AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) | Video or podcast to transcript, summary and translation | ✅ Apache-2.0 | HTTP API | Downloads may break video platforms' terms |
+| [Minute](https://github.com/i-dot-ai/minute) | Meeting recording to minutes (UK government AI team) | ✅ MIT | HTTP API | Incubation; cloud transcription |
 | [Vexa](https://github.com/Vexa-ai/vexa) | Meeting bots for Meet, Teams and Zoom with live transcripts | ✅ Apache-2.0 | REST, WebSocket | Transcription needs a GPU or a hosted token |
 
 ### Slides and diagrams
@@ -194,6 +207,7 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [GBP Autopilot](https://github.com/tanzeeldevAi/google-business-profile-ai-automation) | Local business review replies and Google profile posts | ✅ MIT | CLI | Needs each business's Google access |
 | [podcast-creator](https://github.com/lfnovo/podcast-creator) | Text to multi-voice podcast | ✅ MIT | Library | Text-to-speech cost |
 | [Postiz](https://github.com/gitroomhq/postiz-app) | Social media scheduling with AI | ⚠️ AGPL-3.0 | | |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Plain request to a produced video | ⚠️ AGPL-3.0 | | |
 
 ### Sales and leads
 
@@ -245,6 +259,25 @@ These answer when opened but don't run on their own. Several work well behind a 
 |---|---|---|---|---|
 | [shipping-label-agent](https://github.com/fetchai/innovation-lab-examples/tree/main/pydantic-agent/shipping-label-agent) | Compares carrier rates (Shippo) and buys the label after the price is approved | ✅ MIT | uAgents | Fetch.ai sample; rates and labels, not tracking |
 
+### Procurement and bids
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [ForgeFlow](https://github.com/JayleeBot/ForgeFlow) | Reads supplier replies to price requests (price breaks, lead time, MOQ, terms) and drafts follow-ups; a person approves | ✅ MIT | FastAPI | Claude only; Outlook through Microsoft Graph |
+| [BidMaster-Pro](https://github.com/guangshu100/BidMaster-Pro) | Reads a tender, writes the bid, checks compliance | ⚠️ AGPL-3.0 | REST | Chinese tendering rules |
+
+### Construction
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Takeoff from PDF, CAD, BIM or photos to bill of quantities and cost estimate, with an AI cost advisor | ⚠️ AGPL-3.0 | REST API, web | Active; any of ~20 model providers |
+
+### Health information
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [MediGenius](https://github.com/Md-Emon-Hasan/MediGenius) | Medical information behind a fixed safety gate: crisis detection, refused topics, dosage checked against sources | ✅ MIT | FastAPI | Information, not diagnosis; review before any use |
+
 ### Real estate
 
 | Agent | What it does | License | Interface | Notes |
@@ -293,6 +326,9 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [Linedesk](https://github.com/linedesk/linedesk) | Voice receptionist with Shopify orders during calls | ✅ MIT | OpenAPI, MCP | Very new |
 | [WhatsApp Receptionist](https://github.com/Hiberius/whatsapp-receptionist) | WhatsApp booking for clinics and salons | ✅ MIT | WhatsApp | Claude only |
 | [AI Receptionist](https://github.com/kirklandsig/AIReceptionist) | Phone receptionist for small businesses | ⚠️ AGPL-3.0 | Voice | OpenAI Realtime only |
+| [AVA](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk) | Phone receptionist on Asterisk or FreePBX: transfers, voicemail, calendar booking | ✅ MIT | Admin API, MCP, outbound A2A | Can run fully local; needs a PBX |
+| [Vocero CRM](https://github.com/kevinrivm/vocero-crm) + [Nea](https://github.com/kevinrivm/nea-agent) | Qualifies leads and books appointments over WhatsApp, Instagram, Messenger and TikTok | ✅ MIT | REST | Official Meta API; Spanish docs; young |
+| [fazer.ai agents](https://github.com/fazer-ai/agents) | WhatsApp front desk: scheduling, quotes, billing, hand-off (Brazil) | ✅ Apache-2.0 | REST, MCP, webhooks | Open core; check self-hosting without an account |
 
 Note: LobbyStack moved from AGPL-3.0 to MIT on 2026-09-16. Versions before that date are AGPL-3.0.
 
@@ -304,6 +340,7 @@ Note: LobbyStack moved from AGPL-3.0 to MIT on 2026-09-16. Versions before that 
 | [Enthusiast](https://github.com/upsidelab/enthusiast) | Catalogue enrichment, orders from purchase orders, invoices | ✅ MIT | API | Shopify, WooCommerce, Medusa |
 | [commerce-agents](https://github.com/anthropics/commerce-agents) | Shopping agent for customers and a merchant back office | ✅ Apache-2.0 | Local HTTP API | A reference blueprint; Claude only |
 | [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | AI sales agents on WhatsApp inside a CRM | ✅ MIT | WhatsApp | Unofficial WhatsApp client |
+| [ZapFlow](https://github.com/matheusmongarde/zapflow) | WhatsApp CRM with AI agents, Pix payments and scheduling (Brazil) | ✅ MIT | REST, MCP | Very new; use the official Meta API mode |
 | [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) | Restaurant ordering over WhatsApp | ✅ MIT | WhatsApp | Unofficial WhatsApp client |
 
 ### Restaurants
@@ -317,6 +354,13 @@ Note: LobbyStack moved from AGPL-3.0 to MIT on 2026-09-16. Versions before that 
 | Agent | What it does | License | Interface | Notes |
 |---|---|---|---|---|
 | [healthcare-appointment-agent](https://github.com/awslabs/agentcore-samples/tree/main/02-use-cases/01-conversational-agents/healthcare-appointment-agent) | Immunization status, open slots and booking over FHIR R4 | ✅ Apache-2.0 | MCP | AWS sample; built for HealthLake; health data |
+| [OpenVPM](https://github.com/evangauer/openvpm) | Vet practice software with an AI agent: patients, summaries, overdue vaccines, booking | ⚠️ AGPL-3.0 | REST `/api/v1`, webhooks | Dose suggestions must be checked by a person |
+
+### Property management
+
+| Project | What it does | License | Notes |
+|---|---|---|---|
+| [Condo](https://github.com/open-condo-software/condo) | Property-management software with AI flows: ticket and notice rewriting, questions over files | ✅ MIT | AI features rather than an agent; heavy |
 
 ### Hotels
 
@@ -356,10 +400,13 @@ Not agents themselves; you build agents on them.
 | [OpenFang](https://github.com/RightNow-AI/openfang) | Agent operating system with A2A | ✅ Apache-2.0 |
 | [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | Personal-agent harness | ✅ Apache-2.0 |
 | [OpenLivery](https://github.com/sarrazola/openlivery) | WhatsApp agents for agencies | ✅ MIT |
+| [Yosemite Crew](https://github.com/YosemiteCrew/Yosemite-Crew) | Animal-health software with MCP | ⚠️ AGPL-3.0 |
+| [massing](https://github.com/ibuilder/massing) | BIM and general-contractor portal | ✅ MIT |
+| [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff) | Construction takeoff and estimating (AI from a paid marketplace) | ⚠️ AGPL-3.0 |
 
 ## Agents that already speak A2A
 
-Ready to talk to other agents over the Agent2Agent protocol without an adapter: OpenClaw, Hermes Agent (plugin), ZeroClaw, NullClaw, OpenCrabs, RsClaw, QwenPaw (plugin), zeph, Bitterbot, echo-agent and MultiAgentPPT. So far A2A shows up mostly in personal agents. We found no mature service or organization agent that ships with it.
+Ready to talk to other agents over the Agent2Agent protocol without an adapter: OpenClaw, Hermes Agent (plugin), ZeroClaw, NullClaw, OpenCrabs, RsClaw, QwenPaw (plugin), zeph, Bitterbot, echo-agent, MultiAgentPPT and AVA (outbound). So far A2A shows up mostly in personal agents. We found no mature service or organization agent that ships with it.
 
 ## Still missing
 
@@ -373,13 +420,18 @@ No good open-source agent was found for these yet. Contributions are welcome.
 - Real-estate listing writing and viewing booking
 - Hotel concierge
 - Insurance and banking agents that aren't tied to one cloud
+- Farm advice, field-service dispatch, energy and utilities support
+- Government benefits, immigration help, legal aid and nonprofit grant writing
+- Accessibility (plain-language rewriting) and mobile-money assistants
 
 ## Not listed, and why
 
-- **Non-commercial or source-available licenses:** GAIA, FamilyWell, Hexabot, Attendee, LogisticsX.
+- **Non-commercial or source-available licenses:** GAIA, FamilyWell, Hexabot, Attendee, LogisticsX, microrealestate, SparkyFitness, Notifuse, Bytedesk.
 - **Extra license terms:** Sparrow, Evo CRM, SQLBot, Ignitic, tgo.
 - **Paid license needed:** Chatwoot's AI agent needs its enterprise license.
 - **Archived or no longer maintained:** SalesGPT, Vanna, open_deep_research, STORM, Dataherald, Second-Me, OpenHealth, Mail-0/Zero, Dialoqbase, WebWhiz, JoyAgent-JDGenie, Loki.
+- **Unofficial messaging clients:** KakaoTalk and WeChat login bridges.
+- **Mental-health companions** without clinical review.
 - **Terms-of-service risk:** tools that run on consumer chat subscriptions instead of API keys, and auto-posting or auto-apply bots.
 - **No license file:** BettaFish, WriteHERE, dexter.
 - **Frameworks or platforms rather than agents:** Botpress, Parlant, Agent Zero, smolagents, AgentScope, Qwen-Agent, MaxKB.
