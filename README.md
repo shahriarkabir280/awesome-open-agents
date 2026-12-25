@@ -35,6 +35,7 @@ Each entry was checked on its repository in December 2026: the license, recent a
   - [Hiring and careers](#hiring-and-careers)
   - [Education](#education)
   - [Travel](#travel)
+  - [Shipping](#shipping)
   - [Real estate](#real-estate)
   - [Browser tasks](#browser-tasks)
   - [News and fact-checking](#news-and-fact-checking)
@@ -42,8 +43,11 @@ Each entry was checked on its repository in December 2026: the license, recent a
   - [Support desks and knowledge](#support-desks-and-knowledge)
   - [Receptionists and voice](#receptionists-and-voice)
   - [Shops and commerce](#shops-and-commerce)
+  - [Restaurants](#restaurants)
+  - [Clinics](#clinics)
   - [Hotels](#hotels)
   - [Inside a company](#inside-a-company)
+- [Cloud-bound samples](#cloud-bound-samples)
 - [Platforms for building agents](#platforms-for-building-agents)
 - [Agents that already speak A2A](#agents-that-already-speak-a2a)
 - [Still missing](#still-missing)
@@ -120,6 +124,7 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Market and strategy research | ✅ MIT | API, MCP | Use for research only, never automatic trading |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Team of analyst agents studies a stock | ✅ Apache-2.0 | CLI | Not financial advice |
 | [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Equity research reports | ✅ Apache-2.0 | | Platform-like |
+| [Financial Advisor](https://github.com/google/adk-recipes/tree/main/contrib/python/financial-advisor) | Market analysis, strategy and risk notes for a ticker | ✅ Apache-2.0 | ADK HTTP API | Google sample; Gemini; not financial advice |
 
 ### Writing
 
@@ -185,6 +190,7 @@ These answer when opened but don't run on their own. Several work well behind a 
 | [AiToEarn](https://github.com/yikart/AiToEarn) | AI content posted to social platforms | ✅ MIT | Web UI | Platform terms |
 | [ViMax](https://github.com/HKUDS/ViMax) | Idea or script to video | ✅ MIT | CLI, MCP, web | Cost per video |
 | [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | Long video to shorts | ✅ MIT | CLI | |
+| [AI SEO Audit Team](https://github.com/fetchai/innovation-lab-examples/tree/main/google-adk/ai_seo_audit_team) | URL in, SEO audit report out | ✅ MIT | uAgents (Fetch.ai) | Sample; Gemini; needs Firecrawl |
 | [GBP Autopilot](https://github.com/tanzeeldevAi/google-business-profile-ai-automation) | Local business review replies and Google profile posts | ✅ MIT | CLI | Needs each business's Google access |
 | [podcast-creator](https://github.com/lfnovo/podcast-creator) | Text to multi-voice podcast | ✅ MIT | Library | Text-to-speech cost |
 | [Postiz](https://github.com/gitroomhq/postiz-app) | Social media scheduling with AI | ⚠️ AGPL-3.0 | | |
@@ -230,12 +236,22 @@ These answer when opened but don't run on their own. Several work well behind a 
 | Agent | What it does | License | Interface | Notes |
 |---|---|---|---|---|
 | [Paladio](https://github.com/Leandro-Juan/paladio) | Trip plans, flight and hotel deal watching | ⚠️ AGPL-3.0 | REST, MCP | Single maintainer |
+| [AI Travel Agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | Understands a trip request, suggests places, plans an itinerary (no booking) | ✅ MIT | MCP servers | Microsoft sample; Azure OpenAI or local models; heavy |
+| [duffel-agent](https://github.com/fetchai/innovation-lab-examples/tree/main/duffel-agent) | Searches and books real flights through the Duffel API | ✅ MIT | uAgents | Sample; its payment check uses crypto, keep it off |
+
+### Shipping
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [shipping-label-agent](https://github.com/fetchai/innovation-lab-examples/tree/main/pydantic-agent/shipping-label-agent) | Compares carrier rates (Shippo) and buys the label after the price is approved | ✅ MIT | uAgents | Fetch.ai sample; rates and labels, not tracking |
 
 ### Real estate
 
 | Agent | What it does | License | Interface | Notes |
 |---|---|---|---|---|
 | [PropVector](https://github.com/AleksNeStu/ai-real-estate-assistant) | Price analysis from similar sales, property search, Q&A | ✅ MIT | REST, WebMCP | Price data covers Poland |
+| [conversational-property-finder](https://github.com/fetchai/innovation-lab-examples/tree/main/stripe-payment-agents/conversational-property-finder) | Property search in plain language over an MLS API | ✅ MIT | uAgents | Demo-grade; paid MLS key |
+| [real-estate-search-agent](https://github.com/fetchai/innovation-lab-examples/tree/main/Claude%20Agent%20SDK/real-estate-search-agent) | Property search, results to Google Sheets | ✅ MIT | uAgents | Scrapes listing sites (their terms of service) |
 
 ### Browser tasks
 
@@ -247,6 +263,7 @@ These answer when opened but don't run on their own. Several work well behind a 
 
 | Agent | What it does | License | Interface | Notes |
 |---|---|---|---|---|
+| [LLM Auditor](https://github.com/google/adk-recipes/tree/main/contrib/python/llm-auditor) | Text in: claims checked on the web, report and corrected text out | ✅ Apache-2.0 | ADK HTTP API | Google sample; Gemini (uses Google Search) |
 | [factpack](https://github.com/Horace-Maxwell/factpack) | News briefings checked against their sources | ✅ Apache-2.0 | Docker | Runs on local models |
 | [Horizon](https://github.com/Thysrael/Horizon) | Daily briefing from RSS, Hacker News, Reddit and more | ✅ MIT | CLI, MCP | Runs as a batch job |
 | [TrendRadar](https://github.com/sansan0/TrendRadar) | Trend monitoring with AI analysis | ⚠️ GPL-3.0 | MCP | Mostly Chinese platforms |
@@ -270,14 +287,14 @@ These answer when opened but don't run on their own. Several work well behind a 
 
 | Agent | What it does | License | Interface | Notes |
 |---|---|---|---|---|
-| [LobbyStack](https://github.com/lobbystack/lobbystack) | Receptionist for clinics, salons and restaurants: calls, chat, booking | Check the repo (reported as MIT; see note) | REST, MCP | Young |
+| [LobbyStack](https://github.com/lobbystack/lobbystack) | Receptionist for clinics, salons and restaurants: calls, chat, booking | ✅ MIT (since September 2026) | REST, MCP | Young; voice needs OpenAI |
 | [AI-native callcenter](https://github.com/rasonyang/ai-native-callcenter) | Answers a business's phone calls; a person can take over | ✅ Apache-2.0 | HTTP API | Telephony setup needed |
 | [Aiva](https://github.com/7XLabs/Aiva) | Receptionist on phone, web chat, SMS and WhatsApp | ✅ MIT | Webhooks | Very new |
 | [Linedesk](https://github.com/linedesk/linedesk) | Voice receptionist with Shopify orders during calls | ✅ MIT | OpenAPI, MCP | Very new |
 | [WhatsApp Receptionist](https://github.com/Hiberius/whatsapp-receptionist) | WhatsApp booking for clinics and salons | ✅ MIT | WhatsApp | Claude only |
 | [AI Receptionist](https://github.com/kirklandsig/AIReceptionist) | Phone receptionist for small businesses | ⚠️ AGPL-3.0 | Voice | OpenAI Realtime only |
 
-Note: GitHub reports LobbyStack as MIT, but one listing says its README states AGPL-3.0. Read its LICENSE file before use.
+Note: LobbyStack moved from AGPL-3.0 to MIT on 2026-09-16. Versions before that date are AGPL-3.0.
 
 ### Shops and commerce
 
@@ -288,6 +305,18 @@ Note: GitHub reports LobbyStack as MIT, but one listing says its README states A
 | [commerce-agents](https://github.com/anthropics/commerce-agents) | Shopping agent for customers and a merchant back office | ✅ Apache-2.0 | Local HTTP API | A reference blueprint; Claude only |
 | [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | AI sales agents on WhatsApp inside a CRM | ✅ MIT | WhatsApp | Unofficial WhatsApp client |
 | [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) | Restaurant ordering over WhatsApp | ✅ MIT | WhatsApp | Unofficial WhatsApp client |
+
+### Restaurants
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [mcp-agent-langchainjs](https://github.com/Azure-Samples/mcp-agent-langchainjs) | A whole burger shop: orders API, MCP server and an ordering agent | ✅ MIT | HTTP API, MCP | Microsoft sample; runs on Ollama or any OpenAI-compatible model; demo menu |
+
+### Clinics
+
+| Agent | What it does | License | Interface | Notes |
+|---|---|---|---|---|
+| [healthcare-appointment-agent](https://github.com/awslabs/agentcore-samples/tree/main/02-use-cases/01-conversational-agents/healthcare-appointment-agent) | Immunization status, open slots and booking over FHIR R4 | ✅ Apache-2.0 | MCP | AWS sample; built for HealthLake; health data |
 
 ### Hotels
 
@@ -303,6 +332,17 @@ Note: GitHub reports LobbyStack as MIT, but one listing says its README states A
 | [Datus-agent](https://github.com/Datus-ai/Datus-agent) | Ask-your-data agent with a semantic layer | ✅ Apache-2.0 | REST, MCP, CLI | |
 | [nao](https://github.com/getnao/nao) | Agentic BI | ✅ Apache-2.0 with enterprise parts | UI, Slack, MCP | |
 | [Frappe Assistant Core](https://github.com/buildswithpaul/Frappe_Assistant_Core) | Assistant for ERPNext businesses | ⚠️ AGPL-3.0 | MCP | |
+
+## Cloud-bound samples
+
+Complete agents from cloud vendors that need that vendor's services or run on sample data. Good starting points, not ready to run elsewhere.
+
+| Sample | What it does | Ties |
+|---|---|---|
+| [Event-driven claims agent](https://github.com/awslabs/agentcore-samples/tree/main/02-use-cases/02-workflow-automation-agents/event-driven-claims-agent) | Insurance claim triage and routing | AWS (Bedrock, Lambda, DynamoDB); synthetic claims |
+| [adk-recipes](https://github.com/google/adk-recipes) | Loan underwriting, retail product search, brand search optimization | Google Cloud (Gemini, Firestore, BigQuery, Vertex) |
+| [Banking assistant](https://github.com/Azure-Samples/agent-openai-java-banking-assistant) | Balances, transactions, paying invoices from a scan | Azure OpenAI; demo services |
+| [Customer chatbot accelerator](https://github.com/microsoft/customer-chatbot-solution-accelerator) | Support widget for shop, hospital and bank scenarios | Azure (Foundry Agent Service, Cosmos DB) |
 
 ## Platforms for building agents
 
@@ -325,14 +365,14 @@ Ready to talk to other agents over the Agent2Agent protocol without an adapter: 
 
 No good open-source agent was found for these yet. Contributions are welcome.
 
-- Restaurant reservations and menu questions
-- Clinic appointments, intake forms and prescription refills
-- Logistics: shipment tracking, delivery scheduling, customs papers
+- Restaurant reservations (ordering exists; see Restaurants)
+- Clinic intake forms and prescription refills
+- Shipment tracking and delivery scheduling
 - Sales proposals, quotes and call analysis
 - Email campaigns
-- A maintained fact-checking service
 - Real-estate listing writing and viewing booking
-- Insurance claims and banking support
+- Hotel concierge
+- Insurance and banking agents that aren't tied to one cloud
 
 ## Not listed, and why
 
